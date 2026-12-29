@@ -1,0 +1,18 @@
+name: TudyCombatLog
+version: '${version}'
+main: com.tudysmp.tudycombatlog.TudyCombatLogPlugin
+api-version: '26.4.1'
+description: PvP savaş sayacı ve savaştan kaçma (combat log) koruması eklentisi.
+authors:
+  - tudy314
+commands:
+  tudycombatlog:
+    description: TudyCombatLog yönetim komutu.
+    usage: /tudycombatlog reload
+permissions:
+  tudycombatlog.admin:
+    description: TudyCombatLog reload yetkisi.
+    default: op
+  tudycombatlog.bypass:
+    description: Savaş sayacından ve komut kısıtlamasından muafiyet yetkisi.
+    default: false

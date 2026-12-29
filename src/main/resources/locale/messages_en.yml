@@ -1,0 +1,31 @@
+# TudyCombatLog Messages (English)
+# type: CHAT | ACTIONBAR | TITLE | BOSSBAR | BOTH
+
+messages:
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  combat-start:
+    type: ACTIONBAR
+    text: "<gray>You are in combat. Do not log out for <aqua><seconds>s</aqua>.</gray>"
+
+  combat-timer:
+    type: BOSSBAR
+    text: "<gray>In Combat · <aqua><seconds>s</aqua></gray>"
+
+  combat-end:
+    type: ACTIONBAR
+    text: "<gray>You are no longer in combat.</gray>"
+
+  command-blocked:
+    type: ACTIONBAR
+    text: "<gray>You cannot use this command while in combat (<aqua><seconds>s</aqua>).</gray>"
+
+  combat-logged:
+    type: CHAT
+    text: "<white><player></white> <gray>died for logging out during combat.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyCombatLog configuration and messages reloaded.</gray>"

@@ -1,0 +1,31 @@
+# TudyCombatLog Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE | BOSSBAR | BOTH (ACTIONBAR + BOSSBAR)
+
+messages:
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  combat-start:
+    type: ACTIONBAR
+    text: "<gray>Savaşa girdin. <aqua><seconds> sn</aqua> boyunca oyundan çıkma.</gray>"
+
+  combat-timer:
+    type: BOSSBAR
+    text: "<gray>Savaşta · <aqua><seconds> sn</aqua></gray>"
+
+  combat-end:
+    type: ACTIONBAR
+    text: "<gray>Savaş sona erdi. Artık güvenle çıkabilirsin.</gray>"
+
+  command-blocked:
+    type: ACTIONBAR
+    text: "<gray>Savaştayken bu komutu kullanamazsın. (<aqua><seconds> sn</aqua>)</gray>"
+
+  combat-logged:
+    type: CHAT
+    text: "<white><player></white> <gray>savaştan kaçtığı için öldü.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyCombatLog yapılandırması ve mesajları yenilendi.</gray>"

@@ -1,0 +1,28 @@
+# TudyCombatLog Yapılandırması
+# Language: en (English) | tr (Türkçe)
+locale: en
+
+combat:
+  duration-seconds: 15
+  kill-on-quit: true
+  broadcast-combat-log: true
+  bossbar-color: "BLUE"
+  bossbar-overlay: "PROGRESS"
+  blocked-commands:
+    - "spawn"
+    - "home"
+    - "homes"
+    - "ev"
+    - "evler"
+    - "tpa"
+    - "tpahere"
+    - "tpaccept"
+    - "rtp"
+    - "wild"
+    - "rastgele"
+
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudyCombatLog"
